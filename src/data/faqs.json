@@ -1,0 +1,50 @@
+[
+  {
+    "id": "FAQ-101",
+    "intent_tag": "shift_clock_in_help",
+    "audience": "worker",
+    "category": "shifts",
+    "question": "How do I clock in for my shift?",
+    "reply": "Open the app 15 minutes before your shift starts, go to Today's Shift, and tap Clock In while at the venue."
+  },
+  {
+    "id": "FAQ-102",
+    "intent_tag": "worker_cancel_shift",
+    "audience": "worker",
+    "category": "shifts",
+    "question": "How do I cancel an upcoming shift?",
+    "reply": "Open My Shifts, select the shift you need to cancel, and tap Cancel Shift. Cancellations within 24 hours may be subject to the cancellation policy."
+  },
+  {
+    "id": "FAQ-103",
+    "intent_tag": "worker_pay_schedule",
+    "audience": "worker",
+    "category": "payments",
+    "question": "When do workers get paid?",
+    "reply": "Approved timesheets are processed on the weekly payroll cycle and deposited directly to your bank account within 2-3 business days."
+  },
+  {
+    "id": "FAQ-201",
+    "intent_tag": "customer_post_job",
+    "audience": "customer",
+    "category": "events",
+    "question": "How do I book staff for an event?",
+    "reply": "Go to Create Event, select your venue, date, shift timings, and required roles, then publish to notify matching workers."
+  },
+  {
+    "id": "FAQ-202",
+    "intent_tag": "customer_cancel_cutoff",
+    "audience": "customer",
+    "category": "events",
+    "question": "What is the cancellation policy for booked shifts?",
+    "reply": "Shifts cancelled more than 24 hours before start time incur no fee. Cancellations inside the 24-hour window require review by our support team."
+  },
+  {
+    "id": "FAQ-301",
+    "intent_tag": "account_password_reset",
+    "audience": "both",
+    "category": "account",
+    "question": "How do I reset my password?",
+    "reply": "Tap Forgot Password on the sign-in screen, enter your registered email, and enter the one-time verification code sent to your inbox."
+  }
+]
